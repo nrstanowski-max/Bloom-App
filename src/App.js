@@ -108,7 +108,6 @@ export default function BloomApp() {
   ]);
   const [inputValue, setInputValue] = useState("");
   const [isLoading, setIsLoading] = useState(false);
-  const [animatedDay, setAnimatedDay] = useState(today);
   const chatEndRef = useRef(null);
 
   useEffect(() => {
@@ -116,7 +115,6 @@ export default function BloomApp() {
   }, [messages]);
 
   const handleDaySelect = (idx) => {
-    setAnimatedDay(idx);
     setSelectedDay(idx);
   };
 
